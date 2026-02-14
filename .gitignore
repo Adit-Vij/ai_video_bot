@@ -1,0 +1,19 @@
+# Virtual environment
+venv/
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Output files
+output/
+
+# YouTube OAuth credentials
+client_secret.json
+token.pickle
+
+# OS / Editor files
+.DS_Store
+.vscode/
+.idea/
