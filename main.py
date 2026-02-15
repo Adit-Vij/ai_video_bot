@@ -481,7 +481,10 @@ import google.auth.transport.requests
 import pickle
 
 
-SCOPES = ["https://www.googleapis.com/auth/youtube.upload"]
+SCOPES = [
+    "https://www.googleapis.com/auth/youtube.upload",
+    "https://www.googleapis.com/auth/youtube.force-ssl"
+]
 
 
 def authenticate_youtube():
