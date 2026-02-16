@@ -98,9 +98,9 @@ Add to PATH.
 
 ## 🔑 API Configuration
 
-Create a file named `config.py` and add your keys:
+Create a file named `.env` and add your keys:
 
-```python
+```
 GEMINI_API_KEY = "your_gemini_key"
 PEXELS_API_KEY = "your_pexels_key"
 ```
@@ -204,16 +204,6 @@ Re-run with `-upload`.
 ### API Quota Exceeded
 
 Wait for reset or switch API key.
-
----
-
-## 📈 Future Improvements
-
-* Web dashboard
-* Batch scheduling
-* Analytics tracking
-* Cloud deployment
-* Multi-language support
 
 ---
 
