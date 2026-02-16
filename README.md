@@ -56,7 +56,7 @@ ai_video_bot/
 ### 1. Clone Repository
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Adit-Vij/ai_video_bot.git
 cd ai_video_bot
 ```
 
