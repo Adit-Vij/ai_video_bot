@@ -12,6 +12,7 @@ from modules.subtitles import generate_srt
 from modules.video import build_video
 from modules.thumbnail import generate_thumbnail
 from modules.youtube import upload_video, upload_thumbnail, upload_captions
+from modules.karaoke_pipeline import generate_karaoke_video
 
 
 def main():
@@ -90,7 +91,16 @@ def main():
     # ================= Video =================
     print("[7] Video")
 
-    final = build_video(topic, audio, ordered)
+    base_video = build_video(topic, audio, ordered)
+
+    # ================= Karaoke Video =================
+    print("[7.1] Karaoke Video")
+
+    final = generate_karaoke_video(
+        video_path=base_video,
+        srt_path=srt,
+        topic=topic
+    )
 
     # ================= Thumbnail =================
     print("[8] Thumbnail")
