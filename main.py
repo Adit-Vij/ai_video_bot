@@ -25,6 +25,15 @@ def main():
 
     topic = sys.argv[1]
 
+    # Aspect ratio flag (default 16:9)
+    aspect = "16:9"
+
+    if "--vertical" in sys.argv:
+        aspect = "9:16"
+
+    if "--horizontal" in sys.argv:
+        aspect = "16:9"
+
     # Optional flag
     upload_flag = False
 
@@ -91,7 +100,7 @@ def main():
     # ================= Video =================
     print("[7] Video")
 
-    base_video = build_video(topic, audio, ordered)
+    base_video = build_video(topic, audio, ordered, aspect)
 
     # ================= Karaoke Video =================
     print("[7.1] Karaoke Video")
